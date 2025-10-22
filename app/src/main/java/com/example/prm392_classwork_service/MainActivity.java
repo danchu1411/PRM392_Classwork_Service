@@ -1,12 +1,7 @@
 package com.example.prm392_classwork_service;
 
-import android.content.BroadcastReceiver;
-import android.content.Context;
 import android.content.Intent;
-import android.content.IntentFilter;
-import android.graphics.BitmapFactory;
 import android.os.Bundle;
-import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
@@ -18,13 +13,10 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
-import androidx.localbroadcastmanager.content.LocalBroadcastManager; // Giữ lại nếu cần cho các mục đích khác
 
-import com.bumptech.glide.Glide; // Import Glide
+import com.bumptech.glide.Glide;
 import com.bumptech.glide.load.engine.DiskCacheStrategy;
 import com.bumptech.glide.request.RequestOptions;
-
-import java.io.File;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -79,7 +71,7 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
-        imageUrlEditText.setText("https://images.unsplash.com/photo-1549490214-9f79b29e083c?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+        imageUrlEditText.setText("https://wallpapercave.com/wp/wp9414303.jpg");
     }
 
     private void loadImageWithGlide(String imageUrl) {

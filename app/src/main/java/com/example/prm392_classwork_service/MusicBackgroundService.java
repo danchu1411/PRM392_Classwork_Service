@@ -30,7 +30,7 @@ public class MusicBackgroundService extends Service {
         super.onCreate();
         Log.d(TAG, "onCreate: Service created");
         createNotificationChannel();
-        mediaPlayer = MediaPlayer.create(this, R.raw.myMusicBackground);
+        mediaPlayer = MediaPlayer.create(this, R.raw.background);
         if (mediaPlayer != null) {
             mediaPlayer.setLooping(true);
         }
